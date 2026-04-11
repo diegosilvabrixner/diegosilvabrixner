@@ -4,13 +4,12 @@
 
 ## Sobre mim:
 
-- Eu sou o Diego da Silva e tenho 18 anos de idade
+- Eu sou o Diego da Silva e tenho 19 anos de idade
 - 🏙️ Atualmente moro em Capela de Santana, RS
 - 📖 Desenvolvo projetos em Python, C, C++ e JavaScript
 - 🖊️ Conhecimento em Git e Git LFS (Large File Storage)
 - 🎈 Estou sempre disposto a aprender
-- 🎓 Estou no quarto ano do ensino médio com técnico em informática integrado.
-- Atualmente atuo como estagiário do setor de suporte da empresa Agne Sistemas. 
+- 🎓 Estou no primeiro semestre da faculdade de Sistemas de Informação na universidade feevale.
 
 ## Tech Stack: 
 <div>
