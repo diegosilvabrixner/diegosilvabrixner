@@ -4,7 +4,7 @@
 
 ## Sobre mim:
 
-- Eu sou o Diego da Silva e tenho 19 anos de idade
+- Eu sou o Diego da Silva e tenho 20 anos de idade
 - 🏙️ Atualmente moro em Capela de Santana, RS
 - 💼 Sou estagiário de Engenharia de Software na CWI Software e participo do programa CWI Crescer
 - 📖 Desenvolvo APIs REST com Java e Spring Boot e interfaces com Angular e TypeScript
